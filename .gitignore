@@ -1,0 +1,6 @@
+~/api.py
+/trans_py/
+audios/*.mp4
+*.mp4
+api.py
+*.wav
